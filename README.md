@@ -1,6 +1,10 @@
-# Awesome-Web-Time-Clock
+![Awesome Web Time Clock Banner](./assets/banner.svg)
 
-## Top Web Time Clock Ecosystem
+# ⏱️ Awesome-Web-Time-Clock
+
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="htpps://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a> <a href="https://github.com/ishandutta2007/Awesome-Web-Time-Clock/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Web-Time-Clock?style=flat-square" alt="License"/></a> <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+
+## 🌐 Top Web Time Clock Ecosystem
 
 
 
@@ -28,7 +32,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📋 Table of Contents
 
 - [SaaS/Hosted Platforms](#saas-hosted-platforms)
 
@@ -40,14 +44,79 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Sector Overview & Market Dynamics
+## 📊 Sector Overview & Market Dynamics
 
 The global time tracking software market is valued at approximately **$5.8 billion–$6.9 billion** (2025–2026), growing at a ~13%–14% CAGR driven by remote/hybrid work compliance and automated payroll integration. The sector is **moderately fragmented**: a crowded long tail of specialized SaaS and freemium tools competes for SMEs and freelancers, while large HCM and payroll ecosystems (such as Intuit, Paycom, UKG, and ADP) hold moderate concentration at the enterprise tier.
 
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Product | Description | Starting Price | Free Tier / Trial Limit | Company Size (Revenue / Valuation) |
-| :--- | :--- | :--- | :--- | :--- |
+| :## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Web-Time-Clock&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Web-Time-Clock&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome-Web-Time-Clock**! If you find this curated list helpful:
+
+- ⭐ **Star** this repository to help others discover it.
+- 🍴 **Fork** and contribute your favorite web time clock tools.
+- 📢 **Share** it with your team, friends, or community.
+- ☕ **Buy me a coffee** on [GitHub Sponsors](https://github.com/sponsors/ishandutta2007) to support ongoing curation and maintenance!
+
+--- | :## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Web-Time-Clock&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Web-Time-Clock&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome-Web-Time-Clock**! If you find this curated list helpful:
+
+- ⭐ **Star** this repository to help others discover it.
+- 🍴 **Fork** and contribute your favorite web time clock tools.
+- 📢 **Share** it with your team, friends, or community.
+- ☕ **Buy me a coffee** on [GitHub Sponsors](https://github.com/sponsors/ishandutta2007) to support ongoing curation and maintenance!
+
+--- | :## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Web-Time-Clock&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Web-Time-Clock&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome-Web-Time-Clock**! If you find this curated list helpful:
+
+- ⭐ **Star** this repository to help others discover it.
+- 🍴 **Fork** and contribute your favorite web time clock tools.
+- 📢 **Share** it with your team, friends, or community.
+- ☕ **Buy me a coffee** on [GitHub Sponsors](https://github.com/sponsors/ishandutta2007) to support ongoing curation and maintenance!
+
+--- | :## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Web-Time-Clock&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Web-Time-Clock&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome-Web-Time-Clock**! If you find this curated list helpful:
+
+- ⭐ **Star** this repository to help others discover it.
+- 🍴 **Fork** and contribute your favorite web time clock tools.
+- 📢 **Share** it with your team, friends, or community.
+- ☕ **Buy me a coffee** on [GitHub Sponsors](https://github.com/sponsors/ishandutta2007) to support ongoing curation and maintenance!
+
+--- | :## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Web-Time-Clock&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Web-Time-Clock&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome-Web-Time-Clock**! If you find this curated list helpful:
+
+- ⭐ **Star** this repository to help others discover it.
+- 🍴 **Fork** and contribute your favorite web time clock tools.
+- 📢 **Share** it with your team, friends, or community.
+- ☕ **Buy me a coffee** on [GitHub Sponsors](https://github.com/sponsors/ishandutta2007) to support ongoing curation and maintenance!
+
+--- |
 | **[QuickBooks Time](https://quickbooks.intuit.com/time-tracking/)** | Time tracking tightly integrated with QuickBooks payroll and accounting. | **$20/month** base + **$8–$10/user/month** (Premium) | **30-day free trial** (no permanent free plan) | **~$16B+ revenue / ~$71B–$73B market cap** (Intuit, NASDAQ: INTU) |
 | **[Paycom](https://www.paycom.com/)** | Comprehensive single-database HCM platform with mobile time clock and payroll. | **$12–$18 PEPM** (Payroll-only); **$25–$36 PEPM** (Full HCM) | **No free plan or free trial** (demo & contract required) | **~$2.05B+ revenue / ~$5.8B–$10.5B market cap** (NYSE: PAYC) |
 | **[Deputy](https://www.deputy.com/)** | Scheduling and time tracking for shift-based workforces with biometric clocking. | **$5/user/month** (Lite, billed annually; $30/mo minimum) | **14-day free trial** (remaining days honored on early upgrade) | **~$100M+ est. ARR / $1B+ valuation** |
@@ -59,7 +128,7 @@ The global time tracking software market is valued at approximately **$5.8 billi
 | **[Jibble](https://www.jibble.io/)** | Time clock with face recognition, selfie capture, geofencing, GPS, and kiosk mode. | **$4.49/user/month** (Premium, billed annually) | **Free forever**: unlimited users, 1 admin, max 2 geofences | **Undisclosed** ($3.28M seed funding; 1.3M+ users) |
 | **[Buddy Punch](https://buddypunch.com/)** | Time clock with webcam photos, GPS/geofencing, QR codes, and kiosk mode. | **$19/month** base + **$4.99–$5.99/user/month** (Starter) | **14-day free trial** (no credit card required) | **~$800K–$815K est. annual revenue** |
 
-## Open-Source GitHub Projects
+## 🛠️ Open-Source GitHub Projects
 
 - **[ActivityWatch](https://github.com/ActivityWatch/activitywatch)** [![GitHub stars](https://img.shields.io/github/stars/ActivityWatch/activitywatch?style=social&color=white)](https://github.com/ActivityWatch/activitywatch/stargazers)  
   Automated, privacy-first local time tracker that records active windows, applications, and browser usage without sending data to the cloud.
@@ -87,7 +156,7 @@ The global time tracking software market is valued at approximately **$5.8 billi
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -105,7 +174,7 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 
 
@@ -120,6 +189,19 @@ Star the repo if you find it useful!
 - Open-source time tracking is under-represented relative to SaaS. **Kimai** is the only mature, actively maintained project in this space; the others listed are modules within broader HR platforms rather than dedicated web time clocks.
 
 
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Web-Time-Clock&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Web-Time-Clock&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome-Web-Time-Clock**! If you find this curated list helpful:
+
+- ⭐ **Star** this repository to help others discover it.
+- 🍴 **Fork** and contribute your favorite web time clock tools.
+- 📢 **Share** it with your team, friends, or community.
+- ☕ **Buy me a coffee** on [GitHub Sponsors](https://github.com/sponsors/ishandutta2007) to support ongoing curation and maintenance!
 
 ---
 
