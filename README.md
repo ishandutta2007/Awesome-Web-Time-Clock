@@ -40,89 +40,46 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
+## Sector Overview & Market Dynamics
+
+The global time tracking software market is valued at approximately **$5.8 billion–$6.9 billion** (2025–2026), growing at a ~13%–14% CAGR driven by remote/hybrid work compliance and automated payroll integration. The sector is **moderately fragmented**: a crowded long tail of specialized SaaS and freemium tools competes for SMEs and freelancers, while large HCM and payroll ecosystems (such as Intuit, Paycom, UKG, and ADP) hold moderate concentration at the enterprise tier.
+
 ## SaaS/Hosted Platforms
 
-
-
-- **[Paycom](https://www.paycom.com/)**  
-
-  Comprehensive HCM platform with an online time clock that users rate 4.91/5 for Time & Attendance; employees can clock in/out from phones, manage timesheets, and access payroll data through a single database system. Pricing is quote-based .
-
-
-
-- **[Clockify](https://clockify.me/)**  
-
-  Free time tracking for unlimited users with paid tiers adding project budgets, scheduling, GPS tracking, and activity monitoring. Free plan covers basic timekeeping; Basic at $3.99/user/month (annual), Standard at $5.49, Pro at $7.99, Enterprise at $11.99 .
-
-
-
-- **[Toggl Track](https://toggl.com/track/)**  
-
-  Simple time tracking with a free plan for basic needs; Starter at $9/license/month adds team reporting and billable rates, Premium at $18 adds more advanced features, Enterprise is custom. Popular for freelancers and small teams due to its minimal interface .
-
-
-
-- **[Harvest](https://www.getharvest.com/)**  
-
-  Time tracking with invoicing and reporting, strongly integrated with accounting tools like Xero and QuickBooks. Free plan for one freelancer (2 projects); Pro at $11/seat/month (annual) for unlimited projects and team reporting; Premium at $14 adds profitability reporting and approvals. Note: pricing increased significantly in 2026, with some long-term users reporting 5–7× increases .
-
-
-
-- **[QuickBooks Time](https://quickbooks.intuit.com/time-tracking/)**  
-
-  Time tracking tightly integrated with QuickBooks payroll and accounting. Time Premium at $6/user/month (promotional) plus a base fee; Time Elite at $12/user/month adds project tracking and mileage. Requires QuickBooks Online for time-only plans .
-
-
-
-- **[Deputy](https://www.deputy.com/)**  
-
-  Scheduling and time tracking for shift-based workforces. Lite at $5/user/month (annual), Core at $6.50 adds auto-scheduling and biometric clocking, Pro at $9 adds advanced analytics and SSO. Monthly billing carries a $30 minimum invoice .
-
-
-
-- **[Homebase](https://joinhomebase.com/)**  
-
-  Free forever time clock with PIN-based clock-in, GPS and photo verification, break and overtime tracking, and payroll export. The Basic plan is genuinely free for small teams; paid tiers add scheduling and payroll services .
-
-
-
-- **[Buddy Punch](https://buddypunch.com/)**  
-
-  Time clock with webcam photos, GPS/geofencing, QR code scanning, kiosk mode, and job/location tracking. Pro at $6.99/user/month includes core features; GPS and scheduling are paid add-ons at $2/user/month and $1/user/month respectively .
-
-
-
-- **[Jibble](https://www.jibble.io/)**  
-
-  Free forever for unlimited users with face recognition, selfie capture, geofencing, GPS stamping, NFC/PIN verification, offline mode, and kiosk support. Paid tiers add advanced reporting and integrations; the free plan is unusually feature-complete for a zero-cost offering .
-
-
-
-- **[Hubstaff](https://hubstaff.com/)**  
-
-  Time tracking with activity monitoring, screenshots, app/URL tracking, and project budgets. Starter at $4.99/seat/month (2-seat minimum), Grow at $7.50 adds integrations and idle timeout, Team at $10 adds scheduling and payments. Designed for remote teams with productivity monitoring needs .
-
-
+| Product | Description | Starting Price | Free Tier / Trial Limit | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[QuickBooks Time](https://quickbooks.intuit.com/time-tracking/)** | Time tracking tightly integrated with QuickBooks payroll and accounting. | **$20/month** base + **$8–$10/user/month** (Premium) | **30-day free trial** (no permanent free plan) | **~$16B+ revenue / ~$71B–$73B market cap** (Intuit, NASDAQ: INTU) |
+| **[Paycom](https://www.paycom.com/)** | Comprehensive single-database HCM platform with mobile time clock and payroll. | **$12–$18 PEPM** (Payroll-only); **$25–$36 PEPM** (Full HCM) | **No free plan or free trial** (demo & contract required) | **~$2.05B+ revenue / ~$5.8B–$10.5B market cap** (NYSE: PAYC) |
+| **[Deputy](https://www.deputy.com/)** | Scheduling and time tracking for shift-based workforces with biometric clocking. | **$5/user/month** (Lite, billed annually; $30/mo minimum) | **14-day free trial** (remaining days honored on early upgrade) | **~$100M+ est. ARR / $1B+ valuation** |
+| **[Homebase](https://joinhomebase.com/)** | Time clock with PIN, GPS, photo verification, break/overtime tracking, and payroll export. | **$24/location/month** (Essentials, annual) or **$30/mo** monthly | **Free forever (Basic)**: 1 location, up to 10 employees, 90-day history | **~$150M–$180M est. revenue / ~$450M–$550M+ valuation** |
+| **[Clockify](https://clockify.me/)** | Time tracking with project budgets, scheduling, GPS tracking, and activity monitoring. | **$3.99/user/month** (Basic, billed annually) | **Free forever**: up to 5 active users, 31-day reporting window, no CSV/Excel export | **~$85M–$87M est. revenue** (CAKE.com) |
+| **[Toggl Track](https://toggl.com/track/)** | Minimalist time tracking with calendar integrations and team reporting. | **$9/user/month** (Starter, billed annually) | **Free forever**: up to 3 users, basic timers & personal reports | **~$30M–$33M est. ARR** |
+| **[Hubstaff](https://hubstaff.com/)** | Time tracking with activity monitoring, screenshots, app/URL tracking, and budgets. | **$4.99/user/month** (Starter, annual; 2-seat minimum) | **14-day free trial** (no permanent free plan) | **~$22M–$30M+ ARR** (PE-backed by WestView Capital) |
+| **[Harvest](https://www.getharvest.com/)** | Time tracking with invoicing, expense tracking, and accounting integrations. | **$9/seat/month** (Teams, annual) + Flex usage fees | **Free forever**: 1 user, 2 active projects | **Undisclosed** (Acquired by Bending Spoons in 2025) |
+| **[Jibble](https://www.jibble.io/)** | Time clock with face recognition, selfie capture, geofencing, GPS, and kiosk mode. | **$4.49/user/month** (Premium, billed annually) | **Free forever**: unlimited users, 1 admin, max 2 geofences | **Undisclosed** ($3.28M seed funding; 1.3M+ users) |
+| **[Buddy Punch](https://buddypunch.com/)** | Time clock with webcam photos, GPS/geofencing, QR codes, and kiosk mode. | **$19/month** base + **$4.99–$5.99/user/month** (Starter) | **14-day free trial** (no credit card required) | **~$800K–$815K est. annual revenue** |
 
 ## Open-Source GitHub Projects
 
+- **[ActivityWatch](https://github.com/ActivityWatch/activitywatch)** [![GitHub stars](https://img.shields.io/github/stars/ActivityWatch/activitywatch?style=social&color=white)](https://github.com/ActivityWatch/activitywatch/stargazers)  
+  Automated, privacy-first local time tracker that records active windows, applications, and browser usage without sending data to the cloud.
 
+- **[Solidtime](https://github.com/solidtime-io/solidtime)** [![GitHub stars](https://img.shields.io/github/stars/solidtime-io/solidtime?style=social&color=white)](https://github.com/solidtime-io/solidtime/stargazers)  
+  Modern open-source time tracker built with Laravel and Vue, designed as a self-hosted alternative to Toggl Track and Harvest.
 
-- **[Kimai](https://github.com/kimai/kimai)**  
+- **[Frappe HR](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+  Full open-source HRMS with attendance, shift tracking, and leave management; suitable if you need a broader HR platform rather than a dedicated time clock.
 
-  The most established open-source time-tracking application (AGPL-3.0, PHP), with 4,500+ GitHub stars and active development. Web-based multi-user timesheets, reporting, invoicing, and project/customer tracking. Available as self-hosted on-premise or via managed SaaS. Well-suited for freelancers and small teams; lacks native payroll integration and advanced compliance features found in commercial WFM suites .
+- **[Kimai](https://github.com/kimai/kimai)** [![GitHub stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers)  
+  Established open-source web time-tracking application (AGPL-3.0, PHP) with multi-user timesheets, reporting, invoicing, and project/customer tracking.
 
+- **[Traggo](https://github.com/traggo/server)** [![GitHub stars](https://img.shields.io/github/stars/traggo/server?style=social&color=white)](https://github.com/traggo/server/stargazers)  
+  Self-hosted, tag-based time tracking tool that replaces rigid project/task hierarchies with flexible tag combinations.
 
+- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
+  Established open-source HRM with attendance modules; Community edition is self-hostable with basic time tracking.
 
-### Additional Strong Open-Source Options
-
-
-
-- **Frappe HR** — Full HRMS with attendance and shift tracking; time clock functionality exists but is not the primary focus. Suitable if you need a broader HR platform rather than a dedicated time clock.
-
-- **OrangeHRM** — Established HRM with attendance modules; Community edition is self-hostable but time tracking is basic compared to dedicated tools.
-
-- **TimeTrex Community** — Open-source attendance and job costing with punch in/out; no official Docker container, but viable for air-gapped or compliance-focused deployments.
+- **TimeTrex Community** — Open-source attendance and job costing with punch in/out (hosted primarily on SourceForge rather than GitHub); viable for air-gapped or compliance-focused deployments.
 
 
 
